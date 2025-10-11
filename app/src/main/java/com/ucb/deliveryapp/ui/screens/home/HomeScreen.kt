@@ -1,6 +1,7 @@
 package com.ucb.deliveryapp.ui.screens.home
 
 import androidx.compose.foundation.Image
+import com.ucb.deliveryapp.ui.screens.MapLibreView
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -43,14 +44,14 @@ fun HomeScreen() {
                     .padding(12.dp),
                 verticalArrangement = Arrangement.Top
             ) {
-                Image(
-                    painter = painterResource(id = R.drawable.map_mock),
-                    contentDescription = "Mapa",
+                Box(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(180.dp)
+                        .height(220.dp)
                         .clip(RoundedCornerShape(12.dp))
-                )
+                ) {
+                    MapLibreView(modifier = Modifier.fillMaxSize())
+                }
 
                 Spacer(modifier = Modifier.height(12.dp))
 
