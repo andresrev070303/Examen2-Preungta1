@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "891607159314",
+    "firebase_url": "https://examenappandres-default-rtdb.firebaseio.com",
+    "project_id": "examenappandres",
+    "storage_bucket": "examenappandres.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891607159314:android:43ffdd420fe8a12bf37ecb",
+        "android_client_info": {
+          "package_name": "com.ucb.deliveryapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAm_2qzJoxJRU8Le4b6Lu1g_QIdriGDKg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
