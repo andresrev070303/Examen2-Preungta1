@@ -71,6 +71,8 @@ dependencies {
     implementation(libs.androidx.ui.graphics)
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
+    implementation("androidx.compose.material:material-icons-extended-android:1.6.8")
+    implementation("io.coil-kt:coil-compose:2.6.0")
 
     implementation("androidx.room:room-runtime:2.6.1")
     implementation(libs.play.services.maps)
@@ -81,6 +83,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4")
     implementation("androidx.navigation:navigation-compose:2.8.1")
     implementation("org.maplibre.gl:android-sdk:11.6.1")
+    implementation("androidx.core:core-splashscreen:1.0.1")
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)

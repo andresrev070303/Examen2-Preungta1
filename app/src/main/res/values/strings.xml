@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">deliveryapp</string>
+    <string name="loading">Cargando...</string>
 </resources>

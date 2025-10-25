@@ -6,12 +6,14 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import com.ucb.deliveryapp.ui.screens.home.HomeScreen
 import com.ucb.deliveryapp.ui.screens.login.LoginScreen
+import com.ucb.deliveryapp.ui.screens.photo.PhotoScreen
 import com.ucb.deliveryapp.ui.screens.register.RegisterScreen
 
 object Routes {
     const val LOGIN = "login"
     const val REGISTER = "register"
     const val HOME = "home"
+    const val PHOTO = "photo"
 }
 
 @Composable
@@ -27,7 +29,10 @@ fun AppNavHost(navController: NavHostController) {
             RegisterScreen(onRegisterSuccess = { navController.popBackStack() })
         }
         composable(Routes.HOME) {
-            HomeScreen()
+            HomeScreen(onNavigateToPhoto = { navController.navigate(Routes.PHOTO) })
+        }
+        composable(Routes.PHOTO) {
+            PhotoScreen()
         }
     }
 }
